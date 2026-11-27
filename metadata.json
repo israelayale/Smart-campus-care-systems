@@ -1,0 +1,6 @@
+{
+  "name": "CampusCare - Student Support Portal",
+  "description": "Complete university student support platform for reporting campus problems, submitting complaints, requesting clearance and documents, tracking service requests, and accessing campus announcements.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
